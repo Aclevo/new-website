@@ -1,3 +1,4 @@
+// @ts-check
 import "./globals.css";
 import ErrorBoundary from "./components/ErrorBoundary";
 import JsonLd from "./components/JsonLd";
