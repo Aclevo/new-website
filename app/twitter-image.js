@@ -1,3 +1,4 @@
+// @ts-check
 import { ImageResponse } from "next/og";
 import { config } from "./config";
 

@@ -1,8 +1,17 @@
 "use client";
 
-import { Component } from "react";
+import { Component, type ReactNode } from "react";
 
-class ErrorBoundary extends Component {
+// Should fix TS2339 error code
+type ErrorBoundaryProps = {
+  children: ReactNode;
+};
+type ErrorBoundaryState = {
+  hasError: boolean;
+  error: Error | null;
+};
+
+class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundaryState> {
   constructor(props) {
     super(props);
     this.state = { hasError: false, error: null };

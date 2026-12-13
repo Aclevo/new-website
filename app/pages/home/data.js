@@ -42,18 +42,18 @@ const fetchWithRetry = async (url, retries = 3) => {
 export const getTopProject = cache(async () => {
   "use cache";
   const data = await fetchWithRetry(
-    `${org.githubApi}/repos/${org.name}/Project-Astronomy`,
+    `${org.githubApi}/repos/${org.name}/Celestial`,
   );
   return {
-    name: "Project Astronomy",
-    tagline: "Port of Celestial to Automated Linux From Scratch",
+    name: "Celestial",
+    tagline: "A Linux-based operating system, based on Debian 13!",
     description:
-      "Try out our first ever port of Celestial! We've converted the entire project into a functional Automated Linux-based operating system, directly from scratch!",
+      "Celestial Linux is a live and installable operating system built with live-build, based on Debian 13.8 'trixie' (amd64) and shipping the KDE Plasma 6 desktop!",
     stars: data.stargazers_count,
     contributors: data.contributors_count,
     openIssues: data.open_issues_count,
-    repoLink: "https://github.com/Aclevo/Project-Astronomy",
-    issuesLink: "https://github.com/Aclevo/Project-Astronomy/issues"
+    repoLink: "https://github.com/Aclevo/Celestial",
+    issuesLink: "https://github.com/Aclevo/Celestial/issues"
   };
 });
 
